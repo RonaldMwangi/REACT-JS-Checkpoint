@@ -1,70 +1,97 @@
-# Getting Started with Create React App
+# React Bootstrap Checkpoint
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a simple React application created as part of a React checkpoint exercise. It demonstrates the use of React-Bootstrap components including Navbar, Cards, and layout components.
 
-## Available Scripts
+## Project Setup
+
+### Prerequisites
+- Node.js (v24.13.0 or higher)
+- npm (v11.6.2 or higher)
+
+### Installation
+
+```bash
+# Clone or navigate to the project
+cd react-app
+
+# Install dependencies
+npm install
+```
+
+### Available Scripts
 
 In the project directory, you can run:
 
-### `npm start`
+#### `npm start`
 
-Runs the app in the development mode.\
+Runs the app in the development mode.
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
+The page will reload when you make changes.
 You may also see any lint errors in the console.
 
-### `npm test`
+#### `npm run build`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
+Builds the app for production to the `build` folder.
 It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
+The build is minified and the filenames include the hashes.
 Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+#### `npm test`
 
-### `npm run eject`
+Launches the test runner in the interactive watch mode.
+
+#### `npm run eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+react-app/
+├── node_modules/
+├── public/
+├── src/
+│   ├── index.js          # Main entry point with Bootstrap CSS import
+│   ├── App.js            # Main App component with Navbar and Cards
+│   └── reportWebVitals.js
+├── package.json
+└── README.md
+```
+
+## Features
+
+This application includes:
+
+- **Navbar**: A responsive navigation bar with dark theme styling
+- **Heading**: A centered page heading
+- **Three Cards**: Responsive card components displayed in a row layout using React-Bootstrap's grid system
+
+## Dependencies
+
+- `react` - JavaScript library for building user interfaces
+- `react-dom` - React package for working with the DOM
+- `react-bootstrap` - Bootstrap components built with React
+- `bootstrap` - CSS framework for styling
+
+## Usage
+
+After starting the app with `npm start`, you will see:
+
+1. A dark-themed navigation bar at the top labeled "React Bootstrap App"
+2. A centered heading "My Cards"
+3. Three responsive cards displayed side-by-side on medium screens and stacked on smaller screens
+
+Each card contains:
+- A title
+- Descriptive text
+- A "Learn more" link
 
 ## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started)
+- [React documentation](https://reactjs.org/)
+- [React-Bootstrap documentation](https://react-bootstrap.github.io/)
